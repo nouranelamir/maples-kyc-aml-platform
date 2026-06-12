@@ -4,7 +4,7 @@ AI-powered investor screening and compliance platform built for Maples Group ($4
 
 **Impact:** $1.39M projected annual savings · 287% three-year ROI · investor onboarding cut from 3 months to 10 days · false-positive alerts reduced by 50%.
 
-📖 **Full case study:** [nouran-elamir.com/maples](https://nouran-elamir.com/maples)
+**Full case study:** [nouran-elamir.com/maples](https://nouran-elamir.com/maples)
 
 ## What it does
 
