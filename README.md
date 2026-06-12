@@ -27,4 +27,4 @@ Five-layer design: 1. ingestion (Azure Data Lake Gen2) 2. processing (Databricks
 The production system was delivered to the client in April 2026; client data and proprietary components are excluded under the project SOW.
 
 ---
-*Nouran ElAmir — Team Lead & Data Strategist · [nouran-elamir.com](https://nouran-elamir.com)*
+*Nouran ElAmir - Team Lead & Data Strategist · [nouran-elamir.com](https://nouran-elamir.com)*
